@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://xjcjwvazpeqafuptsfac.supabase.co; form-action 'none'; base-uri 'none'">
+<title>ADAGA: autorizar aplicativo</title>
+<link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+<main>
+  <p class="marca">ADAGA</p>
+  <p id="estado" role="status">Carregando…</p>
+  <form id="entrar" hidden>
+    <h1>Entrar</h1>
+    <label>E-mail <input name="email" type="email" autocomplete="username" required></label>
+    <label>Senha <input name="senha" type="password" autocomplete="current-password" required></label>
+    <button>Entrar</button>
+  </form>
+  <section id="pedido" hidden>
+    <h1>Autorizar <span id="nome"></span>?</h1>
+    <p>Depois de autorizar, você volta para <strong id="destino"></strong>.</p>
+    <p>O nome acima é informado pelo próprio aplicativo. Só autorize se você acabou de conectar o ADAGA nele.</p>
+    <p>Um aplicativo novo começa sem acesso a nenhum dado, até ser liberado.</p>
+    <button id="sim">Autorizar</button>
+    <button id="nao" class="leve">Recusar</button>
+    <p class="conta"><span id="conta"></span> <button id="sair" class="texto">Trocar de conta</button></p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
